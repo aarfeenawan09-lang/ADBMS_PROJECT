@@ -1,0 +1,200 @@
+table_name,column_name,data_type,ordinal,total_rows,null_count,null_pct,distinct_estimate
+area,id,integer,1,120175,0,0.00,120175
+area,gid,uuid,2,120175,0,0.00,120175
+area,name,character varying,3,120175,0,0.00,89427
+area,type,integer,4,120175,32,0.03,9
+area,edits_pending,integer,5,120175,0,0.00,1
+area,last_updated,timestamp with time zone,6,120175,0,0.00,120175
+area,begin_date_year,smallint,7,120175,120128,99.96,32
+area,begin_date_month,smallint,8,120175,120144,99.97,2
+area,begin_date_day,smallint,9,120175,120145,99.98,2
+area,end_date_year,smallint,10,120175,120088,99.93,12
+area,end_date_month,smallint,11,120175,120122,99.96,2
+area,end_date_day,smallint,12,120175,120123,99.96,3
+area,ended,boolean,13,120175,0,0.00,2
+area,comment,character varying,14,120175,0,0.00,68
+area_type,id,integer,1,9,0,0.00,9
+area_type,name,character varying,2,9,0,0.00,9
+area_type,parent,integer,3,9,9,100.00,0
+area_type,child_order,integer,4,9,0,0.00,9
+area_type,description,text,5,9,0,0.00,9
+area_type,gid,uuid,6,9,0,0.00,9
+artist,id,integer,1,3061239,0,0.00,3061239
+artist,gid,uuid,2,3061239,0,0.00,3061239
+artist,name,character varying,3,3061239,0,0.00,1797218
+artist,sort_name,character varying,4,3061239,0,0.00,1751662
+artist,begin_date_year,smallint,5,3061239,2447939,79.97,263
+artist,begin_date_month,smallint,6,3061239,2715834,88.72,12
+artist,begin_date_day,smallint,7,3061239,2738152,89.45,31
+artist,end_date_year,smallint,8,3061239,2903045,94.83,204
+artist,end_date_month,smallint,9,3061239,2956301,96.57,12
+artist,end_date_day,smallint,10,3061239,2961816,96.75,31
+artist,type,integer,11,3061239,695058,22.71,6
+artist,area,integer,12,3061239,1540109,50.31,1420
+artist,gender,integer,13,3061239,1765976,57.69,5
+artist,comment,character varying,14,3061239,0,0.00,11191
+artist,edits_pending,integer,15,3061239,0,0.00,2
+artist,last_updated,timestamp with time zone,16,3061239,135632,4.43,2177198
+artist,ended,boolean,17,3061239,0,0.00,2
+artist,begin_area,integer,18,3061239,2554489,83.45,3052
+artist,end_area,integer,19,3061239,2983791,97.47,826
+artist_credit,id,integer,1,3998188,0,0.00,3998188
+artist_credit,name,character varying,2,3998188,0,0.00,3082634
+artist_credit,artist_count,smallint,3,3998188,0,0.00,24
+artist_credit,ref_count,integer,4,3998188,0,0.00,601
+artist_credit,created,timestamp with time zone,5,3998188,0,0.00,185005
+artist_credit,edits_pending,integer,6,3998188,0,0.00,1
+artist_credit,gid,uuid,7,3998188,0,0.00,3998188
+artist_credit_name,artist_credit,integer,1,7465419,0,0.00,1949060
+artist_credit_name,position,smallint,2,7465419,0,0.00,33
+artist_credit_name,artist,integer,3,7465419,0,0.00,146744
+artist_credit_name,name,character varying,4,7465419,0,0.00,164434
+artist_credit_name,join_phrase,text,5,7465419,0,0.00,357
+artist_type,id,integer,1,6,0,0.00,6
+artist_type,name,character varying,2,6,0,0.00,6
+artist_type,parent,integer,3,6,4,66.67,1
+artist_type,child_order,integer,4,6,0,0.00,5
+artist_type,description,text,5,6,1,16.67,5
+artist_type,gid,uuid,6,6,0,0.00,6
+country_area,area,integer,1,258,0,0.00,258
+gender,id,integer,1,5,0,0.00,5
+gender,name,character varying,2,5,0,0.00,5
+gender,parent,integer,3,5,5,100.00,0
+gender,child_order,integer,4,5,0,0.00,5
+gender,description,text,5,5,4,80.00,1
+gender,gid,uuid,6,5,0,0.00,5
+label,id,integer,1,358241,0,0.00,358241
+label,gid,uuid,2,358241,0,0.00,358241
+label,name,character varying,3,358241,0,0.00,312148
+label,begin_date_year,smallint,4,358241,307260,85.77,138
+label,begin_date_month,smallint,5,358241,339985,94.90,12
+label,begin_date_day,smallint,6,358241,343849,95.98,31
+label,end_date_year,smallint,7,358241,349782,97.64,81
+label,end_date_month,smallint,8,358241,355469,99.23,12
+label,end_date_day,smallint,9,358241,356220,99.44,30
+label,label_code,integer,10,358241,350991,97.98,4744
+label,type,integer,11,358241,200095,55.85,12
+label,area,integer,12,358241,183163,51.13,1497
+label,comment,character varying,13,358241,0,0.00,6346
+label,edits_pending,integer,14,358241,0,0.00,2
+label,last_updated,timestamp with time zone,15,358241,14611,4.08,333869
+label,ended,boolean,16,358241,0,0.00,2
+label_type,id,integer,1,12,0,0.00,12
+label_type,name,character varying,2,12,0,0.00,12
+label_type,parent,integer,3,12,9,75.00,1
+label_type,child_order,integer,4,12,0,0.00,2
+label_type,description,text,5,12,7,58.33,5
+label_type,gid,uuid,6,12,0,0.00,12
+language,id,integer,1,7846,0,0.00,7846
+language,iso_code_2t,character,2,7846,7361,93.82,485
+language,iso_code_2b,character,3,7846,7361,93.82,485
+language,iso_code_1,character,4,7846,7660,97.63,186
+language,name,character varying,5,7846,0,0.00,7846
+language,frequency,smallint,6,7846,0,0.00,3
+language,iso_code_3,character,7,7846,66,0.84,7780
+medium,id,integer,1,6562805,0,0.00,6562805
+medium,release,integer,2,6562805,0,0.00,3307534
+medium,position,integer,3,6562805,0,0.00,79
+medium,format,integer,4,6562805,246277,3.75,63
+medium,name,character varying,5,6562805,0,0.00,1244
+medium,edits_pending,integer,6,6562805,0,0.00,2
+medium,last_updated,timestamp with time zone,7,6562805,0,0.00,252303
+medium,track_count,integer,8,6562805,0,0.00,111
+medium,gid,uuid,9,6562805,0,0.00,6562805
+medium_format,id,integer,1,115,0,0.00,115
+medium_format,name,character varying,2,115,0,0.00,115
+medium_format,parent,integer,3,115,16,13.91,27
+medium_format,child_order,integer,4,115,0,0.00,12
+medium_format,year,smallint,5,115,17,14.78,48
+medium_format,has_discids,boolean,6,115,0,0.00,2
+medium_format,description,text,7,115,76,66.09,39
+medium_format,gid,uuid,8,115,0,0.00,115
+recording,id,integer,1,4539250,0,0.00,4539250
+recording,gid,uuid,2,4539250,0,0.00,4539250
+recording,name,character varying,3,4539250,0,0.00,336587
+recording,artist_credit,integer,4,4539250,0,0.00,88614
+recording,length,integer,5,4539250,358279,7.89,21841
+recording,comment,character varying,6,4539250,0,0.00,1365
+recording,edits_pending,integer,7,4539250,0,0.00,4
+recording,last_updated,timestamp with time zone,8,4539250,527778,11.63,230537
+recording,video,boolean,9,4539250,0,0.00,2
+release,id,integer,1,5986825,0,0.00,5986825
+release,gid,uuid,2,5986825,0,0.00,5986825
+release,name,character varying,3,5986825,0,0.00,421847
+release,artist_credit,integer,4,5986825,0,0.00,111230
+release,release_group,integer,5,5986825,0,0.00,2651412
+release,status,integer,6,5986825,287474,4.80,7
+release,packaging,integer,7,5986825,2453405,40.98,22
+release,language,integer,8,5986825,863263,14.42,113
+release,script,integer,9,5986825,829412,13.85,23
+release,barcode,character varying,10,5986825,2356811,39.37,62652
+release,comment,character varying,11,5986825,0,0.00,1026
+release,edits_pending,integer,12,5986825,0,0.00,7
+release,quality,smallint,13,5986825,0,0.00,4
+release,last_updated,timestamp with time zone,14,5986825,95311,1.59,3445563
+release_country,release,integer,1,13408235,0,0.00,78109
+release_country,country,integer,2,13408235,0,0.00,237
+release_country,date_year,smallint,3,13408235,310426,2.32,107
+release_country,date_month,smallint,4,13408235,1816895,13.55,12
+release_country,date_day,smallint,5,13408235,1993878,14.87,31
+release_group,id,integer,1,4689479,0,0.00,4689479
+release_group,gid,uuid,2,4689479,0,0.00,4689479
+release_group,name,character varying,3,4689479,0,0.00,470333
+release_group,artist_credit,integer,4,4689479,0,0.00,142017
+release_group,type,integer,5,4689479,104638,2.23,5
+release_group,comment,character varying,6,4689479,0,0.00,139
+release_group,edits_pending,integer,7,4689479,0,0.00,2
+release_group,last_updated,timestamp with time zone,8,4689479,0,0.00,278069
+release_group_primary_type,id,integer,1,5,0,0.00,5
+release_group_primary_type,name,character varying,2,5,0,0.00,5
+release_group_primary_type,parent,integer,3,5,5,100.00,0
+release_group_primary_type,child_order,integer,4,5,0,0.00,5
+release_group_primary_type,description,text,5,5,0,0.00,5
+release_group_primary_type,gid,uuid,6,5,0,0.00,5
+release_group_secondary_type,id,integer,1,12,0,0.00,12
+release_group_secondary_type,name,text,2,12,0,0.00,12
+release_group_secondary_type,parent,integer,3,12,12,100.00,0
+release_group_secondary_type,child_order,integer,4,12,0,0.00,1
+release_group_secondary_type,description,text,5,12,0,0.00,12
+release_group_secondary_type,gid,uuid,6,12,0,0.00,12
+release_group_secondary_type_join,release_group,integer,1,998798,0,0.00,916532
+release_group_secondary_type_join,secondary_type,integer,2,998798,0,0.00,12
+release_group_secondary_type_join,created,timestamp with time zone,3,998798,0,0.00,99968
+release_label,id,integer,1,5112755,0,0.00,5112755
+release_label,release,integer,2,5112755,0,0.00,4129709
+release_label,label,integer,3,5112755,63803,1.25,23844
+release_label,catalog_number,character varying,4,5112755,1900520,37.17,196657
+release_label,last_updated,timestamp with time zone,5,5112755,0,0.00,292731
+release_packaging,id,integer,1,24,0,0.00,24
+release_packaging,name,character varying,2,24,0,0.00,24
+release_packaging,parent,integer,3,24,24,100.00,0
+release_packaging,child_order,integer,4,24,0,0.00,3
+release_packaging,description,text,5,24,14,58.33,10
+release_packaging,gid,uuid,6,24,0,0.00,24
+release_status,id,integer,1,7,0,0.00,7
+release_status,name,character varying,2,7,0,0.00,7
+release_status,parent,integer,3,7,7,100.00,0
+release_status,child_order,integer,4,7,0,0.00,7
+release_status,description,text,5,7,0,0.00,7
+release_status,gid,uuid,6,7,0,0.00,7
+release_unknown_country,release,integer,1,498077,0,0.00,498077
+release_unknown_country,date_year,smallint,2,498077,40,0.01,90
+release_unknown_country,date_month,smallint,3,498077,149747,30.07,12
+release_unknown_country,date_day,smallint,4,498077,166303,33.39,31
+script,id,integer,1,159,0,0.00,159
+script,iso_code,character,2,159,0,0.00,159
+script,iso_number,character,3,159,0,0.00,159
+script,name,character varying,4,159,0,0.00,159
+script,frequency,smallint,5,159,0,0.00,4
+track,id,integer,1,4953003,0,0.00,4953003
+track,gid,uuid,2,4953003,0,0.00,4953003
+track,recording,integer,3,4953003,0,0.00,3363361
+track,medium,integer,4,4953003,0,0.00,170587
+track,position,integer,5,4953003,0,0.00,243
+track,number,text,6,4953003,0,0.00,399
+track,name,character varying,7,4953003,0,0.00,321781
+track,artist_credit,integer,8,4953003,0,0.00,66963
+track,length,integer,9,4953003,463506,9.36,21931
+track,edits_pending,integer,10,4953003,0,0.00,1
+track,last_updated,timestamp with time zone,11,4953003,0,0.00,107942
+track,is_data_track,boolean,12,4953003,0,0.00,2

@@ -69,9 +69,9 @@ UNION ALL SELECT 'track length (ms)', min(length), max(length) FROM track
 UNION ALL SELECT 'medium track_count', min(track_count), max(track_count) FROM medium;
 
 -- D. Sample coverage (limitation caused by sampling track by medium id)
-SELECT count(*) AS mediums,
-       count(*) FILTER (WHERE EXISTS (SELECT 1 FROM track t WHERE t.medium = m.id)) AS mediums_with_tracks
-FROM medium m;
+-- Uses a single pass over track (fast) instead of a lookup per medium (very slow)
+SELECT (SELECT count(*) FROM medium) AS mediums,
+       (SELECT count(DISTINCT medium) FROM track) AS mediums_with_tracks;
 
 -- E. Coded values (for the data dictionary)
 SELECT 'area_type' AS code_table, id, name FROM area_type
