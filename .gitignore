@@ -4,3 +4,4 @@ mbdump/
 *.log
 __pycache__/
 *.zip
+*.zip
