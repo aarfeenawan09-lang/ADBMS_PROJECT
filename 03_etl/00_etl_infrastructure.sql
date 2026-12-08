@@ -1,3 +1,4 @@
+-- pgAdmin version: psql meta-commands removed. Open in Query Tool, press F5.
 -- Task 3, step 0: ETL logging and reconciliation tables
 -- Pipeline: original dump files -> COPY into schema musicbrainz (staging) -> cleaned load into schema mbcore
 CREATE SCHEMA IF NOT EXISTS etl;

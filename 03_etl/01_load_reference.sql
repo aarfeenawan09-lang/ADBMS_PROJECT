@@ -1,7 +1,7 @@
+-- pgAdmin version: psql meta-commands removed. Open in Query Tool, press F5.
 -- Task 3, step 1: empty the target, load lookup tables and area
 SET search_path = mbcore, public;
 SET synchronous_commit = off;
-\timing on
 
 TRUNCATE release_summary, track, recording, medium, release_label, release_event, release,
          release_group_secondary_type_join, release_group, label, artist_credit_name, artist_credit,

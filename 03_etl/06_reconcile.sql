@@ -1,7 +1,7 @@
+-- pgAdmin version: psql meta-commands removed. Open in Query Tool, press F5.
 -- Task 3, step 6: reconcile staging (schema musicbrainz) against final (schema mbcore)
 -- Also records the sampling step. Staging counts are exact (count(*)).
 SET search_path = mbcore, public;
-\timing on
 
 TRUNCATE etl.reconciliation;
 
@@ -43,10 +43,3 @@ CROSS JOIN LATERAL (SELECT (xpath('/row/c/text()',
 
 SELECT target_table, source_tables, source_rows, final_rows, difference, explanation
 FROM etl.reconciliation ORDER BY target_table;
-
--- Cleaning transformations recorded
-SELECT step_id, table_name, problem, rule_applied, rows_affected FROM etl.transformation_log ORDER BY step_id;
-
--- Export evidence
-\copy (SELECT * FROM etl.reconciliation ORDER BY target_table) TO 'D:/MB/csv/reconciliation.csv' CSV HEADER
-\copy (SELECT * FROM etl.transformation_log ORDER BY step_id) TO 'D:/MB/csv/transformation_log.csv' CSV HEADER

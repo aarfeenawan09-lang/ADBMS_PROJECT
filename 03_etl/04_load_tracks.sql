@@ -1,7 +1,7 @@
+-- pgAdmin version: psql meta-commands removed. Open in Query Tool, press F5.
 -- Task 3, step 4: medium, recording, track (track and recording are the sampled tables)
 SET search_path = mbcore, public;
 SET synchronous_commit = off;
-\timing on
 
 INSERT INTO etl.transformation_log (table_name, problem, rule_applied, rows_affected, reason)
 SELECT 'medium', 'blank medium name', 'NULLIF(btrim(name), '''') -> NULL', count(*), 'blank means no disc title'

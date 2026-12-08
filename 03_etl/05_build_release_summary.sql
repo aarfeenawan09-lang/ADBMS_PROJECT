@@ -1,7 +1,7 @@
+-- pgAdmin version: psql meta-commands removed. Open in Query Tool, press F5.
 -- Task 3, step 5: build the denormalised release_summary (one row per release)
 SET search_path = mbcore, public;
 SET work_mem = '256MB';
-\timing on
 
 TRUNCATE release_summary;
 

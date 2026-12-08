@@ -1,7 +1,7 @@
+-- pgAdmin version: psql meta-commands removed. Open in Query Tool, press F5.
 -- Task 3, step 3: release group, release, release events, release labels
 SET search_path = mbcore, public;
 SET synchronous_commit = off;
-\timing on
 
 INSERT INTO etl.transformation_log (table_name, problem, rule_applied, rows_affected, reason)
 SELECT 'release_group', 'blank name or blank comment', 'name -> ''(unnamed)'', comment -> NULL', count(*),
