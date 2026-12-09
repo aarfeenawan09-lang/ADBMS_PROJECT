@@ -1,4 +1,5 @@
--- Task 5: performance experiments (run in pgAdmin Query Tool, ONE block at a time: select the block, press F5)
+-- Task 5: performance experiments (run in pgAdmin Query Tool, ONE block at a time: select ONLY that block, then press F5)
+-- Never press F5 with nothing selected: pgAdmin would run the whole file as one transaction, and VACUUM fails inside it.
 -- Rules for fair measurement:
 --   * Start from the current state: no "_ix" indexes exist yet (check below). Do NOT run mbcore_indexes.sql before this.
 --   * Run each EXPLAIN twice and record the second run (warm cache). Copy the plan text into 05_performance/plans/<name>.txt
@@ -39,9 +40,11 @@ ranked AS (
 SELECT decade, rn, country, release_events FROM ranked WHERE rn <= 5 ORDER BY decade, rn;
 
 -- 1C TECHNIQUE: covering index, then re-run the ORIGINAL query (1A text) and compare
+-- 1C-1: select ONLY the next line and press F5
 CREATE INDEX exp_release_event_year_cov_ix ON mbcore.release_event (year) INCLUDE (country_area_id);
+-- 1C-2: select ONLY the next line and press F5 (VACUUM cannot run together with other statements in pgAdmin)
 VACUUM (ANALYZE) mbcore.release_event;
--- now re-run block 1A and record it as "1C index"
+-- 1C-3: now re-run block 1A and record it as "1C index"
 
 -- 1D TECHNIQUE: materialised view of the aggregate, queried instead of the 13.9M-row table
 CREATE MATERIALIZED VIEW mbcore.mv_events_decade_country AS
